@@ -1,0 +1,40 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Lost Frontiers RP",
+    "description": "Fronteiras Perdidas - supporting resource pack",
+    "uuid": "299d6bb2-4919-4a4b-8447-7cd56162b403",
+    "version": [
+      0,
+      1,
+      9
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "description": "Lost Frontiers resources",
+      "type": "resources",
+      "uuid": "2eb910c0-773f-49bf-af2a-a70f2c2532e4",
+      "version": [
+        0,
+        1,
+        9
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "3768cf8a-4afc-4c38-b600-e6f24510c77e",
+      "version": [
+        0,
+        1,
+        9
+      ]
+    }
+  ]
+}

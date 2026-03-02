@@ -1,0 +1,14 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:structure_template_feature": {
+    "description": {
+      "identifier": "lf:small_bridge_structure_feature"
+    },
+    "structure_name": "lostfrontiers:small_bridge",
+    "adjustment_radius": 3,
+    "facing_direction": "random",
+    "constraints": {
+      "grounded": {}
+    }
+  }
+}

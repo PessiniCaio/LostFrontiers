@@ -1,0 +1,18 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "lf:underground_poi_rare_feature"
+    },
+    "features": [
+      [
+        "lf:underground_poi_selector_feature",
+        1
+      ],
+      [
+        "lf:noop_underground_feature",
+        16
+      ]
+    ]
+  }
+}

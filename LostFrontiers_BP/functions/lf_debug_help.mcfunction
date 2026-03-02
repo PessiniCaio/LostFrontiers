@@ -1,0 +1,9 @@
+tellraw @a {"rawtext":[{"text":"[LF] Debug commands:"}]}
+tellraw @a {"rawtext":[{"text":"1) /function lf_debug_place_surface"}]}
+tellraw @a {"rawtext":[{"text":"2) /function lf_debug_place_underground"}]}
+tellraw @a {"rawtext":[{"text":"3) /function lf_debug_place_features"}]}
+tellraw @a {"rawtext":[{"text":"4) /function lf_debug_place_features_forced"}]}
+tellraw @a {"rawtext":[{"text":"5) /function lf_debug_smoke"}]}
+tellraw @a {"rawtext":[{"text":"6) /function lf_debug_ids"}]}
+tellraw @a {"rawtext":[{"text":"7) /function lf_debug_reset_progress"}]}
+tellraw @a {"rawtext":[{"text":"8) /function lf_debug_clean_ui"}]}

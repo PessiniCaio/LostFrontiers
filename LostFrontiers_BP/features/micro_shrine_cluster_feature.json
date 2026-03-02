@@ -1,0 +1,22 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "lf:micro_shrine_cluster_feature"
+    },
+    "features": [
+      [
+        "lf:broken_altar_structure_feature",
+        4
+      ],
+      [
+        "lf:border_marker_structure_feature",
+        3
+      ],
+      [
+        "lf:stone_arch_structure_feature",
+        2
+      ]
+    ]
+  }
+}

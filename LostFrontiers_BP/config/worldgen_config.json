@@ -1,0 +1,323 @@
+{
+  "config_version": 1,
+  "active_profile": "cinematic",
+  "profiles": {
+    "sparse": {
+      "description": "Lower density, wider spacing feel.",
+      "iterations": {
+        "micro_shrine": 1,
+        "micro_camp": 1,
+        "micro_relic": 1,
+        "trail": 1,
+        "underground_poi": 1
+      },
+      "rare_feature_weights": {
+        "lf:micro_shrine_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 10
+        },
+        "lf:micro_camp_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 11
+        },
+        "lf:micro_relic_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 12
+        },
+        "lf:trail_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 8
+        },
+        "lf:underground_poi_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 14
+        }
+      }
+    },
+    "balanced": {
+      "description": "Default MVP behavior.",
+      "iterations": {
+        "micro_shrine": 2,
+        "micro_camp": 2,
+        "micro_relic": 2,
+        "trail": 2,
+        "underground_poi": 1
+      },
+      "rare_feature_weights": {
+        "lf:micro_shrine_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 6
+        },
+        "lf:micro_camp_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 7
+        },
+        "lf:micro_relic_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 8
+        },
+        "lf:trail_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 5
+        },
+        "lf:underground_poi_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 10
+        }
+      }
+    },
+    "dense": {
+      "description": "More frequent generation for stress tests.",
+      "iterations": {
+        "micro_shrine": 3,
+        "micro_camp": 3,
+        "micro_relic": 3,
+        "trail": 3,
+        "underground_poi": 2
+      },
+      "rare_feature_weights": {
+        "lf:micro_shrine_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 3
+        },
+        "lf:micro_camp_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 4
+        },
+        "lf:micro_relic_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 5
+        },
+        "lf:trail_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 2
+        },
+        "lf:underground_poi_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 5
+        }
+      }
+    },
+    "cinematic": {
+      "description": "Scenic spacing and cleaner composition.",
+      "iterations": {
+        "micro_shrine": 1,
+        "micro_camp": 1,
+        "micro_relic": 1,
+        "trail": 1,
+        "underground_poi": 1
+      },
+      "rare_feature_weights": {
+        "lf:micro_shrine_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 12
+        },
+        "lf:micro_camp_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 14
+        },
+        "lf:micro_relic_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 14
+        },
+        "lf:trail_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 9
+        },
+        "lf:underground_poi_rare_feature": {
+          "place_weight": 1,
+          "noop_weight": 16
+        }
+      },
+      "selector_feature_weights_override": {
+        "lf:road_segment_selector_feature": [
+          [
+            "lf:road_straight_structure_feature",
+            12
+          ],
+          [
+            "lf:road_curve_structure_feature",
+            4
+          ],
+          [
+            "lf:road_crossing_structure_feature",
+            1
+          ]
+        ],
+        "lf:micro_camp_cluster_feature": [
+          [
+            "lf:extinguished_camp_structure_feature",
+            3
+          ],
+          [
+            "lf:abandoned_well_structure_feature",
+            1
+          ],
+          [
+            "lf:small_bridge_structure_feature",
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "distribution": {
+    "surface": {
+      "coordinate_eval_order": "xzy",
+      "x_extent": [
+        0,
+        15
+      ],
+      "z_extent": [
+        0,
+        15
+      ],
+      "y_expression": "query.heightmap(variable.worldx, variable.worldz)"
+    },
+    "underground": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    }
+  },
+  "biome_rules": {
+    "micro_shrine": {
+      "include_tags": [
+        "overworld",
+        "plains"
+      ],
+      "exclude_tags": []
+    },
+    "micro_camp": {
+      "include_tags": [
+        "overworld",
+        "taiga"
+      ],
+      "exclude_tags": []
+    },
+    "micro_relic": {
+      "include_tags": [
+        "overworld",
+        "savanna"
+      ],
+      "exclude_tags": []
+    },
+    "trail": {
+      "include_tags": [
+        "overworld"
+      ],
+      "exclude_tags": [
+        "ocean",
+        "river"
+      ]
+    },
+    "underground_poi": {
+      "include_tags": [
+        "overworld"
+      ],
+      "exclude_tags": []
+    }
+  },
+  "selector_feature_weights": {
+    "lf:micro_shrine_cluster_feature": [
+      [
+        "lf:broken_altar_structure_feature",
+        4
+      ],
+      [
+        "lf:border_marker_structure_feature",
+        3
+      ],
+      [
+        "lf:stone_arch_structure_feature",
+        2
+      ]
+    ],
+    "lf:micro_camp_cluster_feature": [
+      [
+        "lf:extinguished_camp_structure_feature",
+        4
+      ],
+      [
+        "lf:abandoned_well_structure_feature",
+        2
+      ],
+      [
+        "lf:small_bridge_structure_feature",
+        2
+      ]
+    ],
+    "lf:micro_relic_cluster_feature": [
+      [
+        "lf:stone_arch_structure_feature",
+        3
+      ],
+      [
+        "lf:broken_altar_structure_feature",
+        2
+      ],
+      [
+        "lf:abandoned_well_structure_feature",
+        2
+      ]
+    ],
+    "lf:road_segment_selector_feature": [
+      [
+        "lf:road_straight_structure_feature",
+        6
+      ],
+      [
+        "lf:road_curve_structure_feature",
+        3
+      ],
+      [
+        "lf:road_crossing_structure_feature",
+        2
+      ]
+    ],
+    "lf:underground_poi_selector_feature": [
+      [
+        "lf:forgotten_chamber_structure_feature",
+        2
+      ],
+      [
+        "lf:collapsed_tunnel_structure_feature",
+        1
+      ]
+    ]
+  },
+  "structure_template_defaults": {
+    "adjustment_radius": 3,
+    "facing_direction": "random",
+    "grounded": true
+  },
+  "structure_template_overrides": {},
+  "snap_features": {
+    "lf:road_segment_snap_feature": {
+      "vertical_search_range": 12,
+      "surface": "floor"
+    }
+  },
+  "rare_feature_mapping": {
+    "lf:micro_shrine_rare_feature": {
+      "place_feature": "lf:micro_shrine_cluster_feature",
+      "noop_feature": "lf:noop_surface_feature"
+    },
+    "lf:micro_camp_rare_feature": {
+      "place_feature": "lf:micro_camp_cluster_feature",
+      "noop_feature": "lf:noop_surface_feature"
+    },
+    "lf:micro_relic_rare_feature": {
+      "place_feature": "lf:micro_relic_cluster_feature",
+      "noop_feature": "lf:noop_surface_feature"
+    },
+    "lf:trail_rare_feature": {
+      "place_feature": "lf:road_segment_snap_feature",
+      "noop_feature": "lf:noop_surface_feature"
+    },
+    "lf:underground_poi_rare_feature": {
+      "place_feature": "lf:underground_poi_selector_feature",
+      "noop_feature": "lf:noop_underground_feature"
+    }
+  }
+}

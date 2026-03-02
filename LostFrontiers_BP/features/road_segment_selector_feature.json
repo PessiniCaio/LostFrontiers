@@ -1,0 +1,22 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "lf:road_segment_selector_feature"
+    },
+    "features": [
+      [
+        "lf:road_straight_structure_feature",
+        12
+      ],
+      [
+        "lf:road_curve_structure_feature",
+        4
+      ],
+      [
+        "lf:road_crossing_structure_feature",
+        1
+      ]
+    ]
+  }
+}

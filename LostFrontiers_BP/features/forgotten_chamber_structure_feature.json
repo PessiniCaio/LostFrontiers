@@ -1,0 +1,14 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:structure_template_feature": {
+    "description": {
+      "identifier": "lf:forgotten_chamber_structure_feature"
+    },
+    "structure_name": "lostfrontiers:forgotten_chamber",
+    "adjustment_radius": 3,
+    "facing_direction": "random",
+    "constraints": {
+      "grounded": {}
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:structure_template_feature": {
+    "description": {
+      "identifier": "lf:border_marker_structure_feature"
+    },
+    "structure_name": "lostfrontiers:border_marker",
+    "adjustment_radius": 3,
+    "facing_direction": "random",
+    "constraints": {
+      "grounded": {}
+    }
+  }
+}

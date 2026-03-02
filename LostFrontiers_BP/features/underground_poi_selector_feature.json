@@ -1,0 +1,18 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "lf:underground_poi_selector_feature"
+    },
+    "features": [
+      [
+        "lf:forgotten_chamber_structure_feature",
+        2
+      ],
+      [
+        "lf:collapsed_tunnel_structure_feature",
+        1
+      ]
+    ]
+  }
+}

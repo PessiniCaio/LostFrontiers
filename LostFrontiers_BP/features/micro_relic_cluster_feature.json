@@ -1,0 +1,22 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "lf:micro_relic_cluster_feature"
+    },
+    "features": [
+      [
+        "lf:stone_arch_structure_feature",
+        3
+      ],
+      [
+        "lf:broken_altar_structure_feature",
+        2
+      ],
+      [
+        "lf:abandoned_well_structure_feature",
+        2
+      ]
+    ]
+  }
+}

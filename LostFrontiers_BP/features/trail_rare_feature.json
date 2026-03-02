@@ -1,0 +1,18 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "lf:trail_rare_feature"
+    },
+    "features": [
+      [
+        "lf:road_segment_snap_feature",
+        1
+      ],
+      [
+        "lf:noop_surface_feature",
+        9
+      ]
+    ]
+  }
+}

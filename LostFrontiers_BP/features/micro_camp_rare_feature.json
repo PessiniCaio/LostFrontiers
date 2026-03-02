@@ -1,0 +1,18 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:weighted_random_feature": {
+    "description": {
+      "identifier": "lf:micro_camp_rare_feature"
+    },
+    "features": [
+      [
+        "lf:micro_camp_cluster_feature",
+        1
+      ],
+      [
+        "lf:noop_surface_feature",
+        14
+      ]
+    ]
+  }
+}
